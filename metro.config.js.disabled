@@ -1,0 +1,9 @@
+const { getDefaultConfig } = require('expo/metro-config');
+const exclusionList = require('metro-config/src/defaults/exclusionList');
+
+const config = getDefaultConfig(__dirname);
+
+// Exclude Python venv folder from Metro watching to avoid permissions issues.
+config.resolver.blacklistRE = exclusionList([/.*[\\/]\.venv[\\/].*/]);
+
+module.exports = config;

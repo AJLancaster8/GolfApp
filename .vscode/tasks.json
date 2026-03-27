@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run numberRecog.py",
+            "type": "shell",
+            "command": "C:\\Users\\ajlbo\\AppData\\Local\\Python\\pythoncore-3.12-64\\python.exe",
+            "args": ["${workspaceFolder}/numberRecog.py"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
